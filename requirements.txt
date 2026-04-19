@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+faiss-cpu
+sentence-transformers
+groq
+openai
+networkx
+node2vec
+scikit-learn
+spacy
+python-multipart
+numpy
